@@ -6,7 +6,7 @@
   if (!cv || !cv.getContext) return;
   var ctx = cv.getContext('2d'), root = document.documentElement;
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var W = 0, H = 0, dpr = 1, ink = '#ffffff', acc = '#9484ff', dark = true;
+  var W = 0, H = 0, dpr = 1, ink = '#ffffff', acc = '#5b8def', dark = true;
   var HALF = 344, HIST = 56, mouse = { x: -9999, y: -9999 }, down = false, wasDown = false;
   var ps = [], raf = null, last = 0;
 
